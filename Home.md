@@ -1,0 +1,3 @@
+Welcome to the Proj7 wiki!
+
+In this project we are going to understand how to use git for the version control of our files. Git will be very useful for our upcoming project. We will upload one main file in the "master" which will include all the basic coding. Thereafter, I will make a branch out of it (as in this case "new"). Now, all of us will edit, update and delete code from that file which is in "new" branch. 
